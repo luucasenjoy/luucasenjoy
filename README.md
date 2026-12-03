@@ -4,6 +4,12 @@ Sou cientista de dados e desenvolvo produtos de inteligência artificial e autom
 
 ## Projetos em destaque
 
+### AI Automation Discovery Framework · Discovery de automação
+
+Compare duas entrevistas fictícias sobre o mesmo processo e descubra como uma única regra muda a recomendação de arquitetura. O framework inclui um prompt versionado, cinco casos de avaliação e um blueprint que liga cada requisito à evidência da entrevista.
+
+[Experimentar o discovery](https://luucasenjoy.github.io/ai-automation-discovery-framework/) · [Explorar o framework](https://github.com/luucasenjoy/ai-automation-discovery-framework)
+
 ### GuIA · Inteligência aplicada à gestão de leads
 
 Depois que um lead digital chega ao parceiro, como saber se o cliente recebeu um retorno? Desenvolvi o GuIA para reunir o histórico de atendimento, priorizar oportunidades e sugerir a próxima melhor ação. Na demonstração, escolha um lead, confira a recomendação e revise a mensagem preparada para WhatsApp.
