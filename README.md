@@ -18,6 +18,18 @@ Uma visita comercial gera compromissos que precisam voltar para a agenda da equi
 
 As duas demonstrações usam dados fictícios.
 
+## Laboratório de projetos
+
+Cinco exemplos públicos com dados fictícios. As versões interativas reproduzem fluxos selecionados das ferramentas originais.
+
+| Projeto | O que você pode testar |
+| --- | --- |
+| [Automação de boletos em Python](https://luucasenjoy.github.io/luucasenjoy/#boletos) | Conferir anexos por destinatário, baixar o código e gerar rascunhos com PDFs de exemplo. |
+| [Prompt de próxima ação do GuIA](https://luucasenjoy.github.io/luucasenjoy/#guia) | Comparar uma decisão com quatro casos de referência e baixar o prompt para avaliar um modelo. |
+| [Credenciamento por QR Code](https://luucasenjoy.github.io/luucasenjoy/#qr) | Entregar uma pulseira, registrar a doação e validar uma entrada com controle de duplicidade. |
+| [OKRs e iniciativas estratégicas](https://luucasenjoy.github.io/luucasenjoy/#okr) | Alternar entre diretoria e áreas e investigar qual iniciativa contribui para cada indicador. |
+| [Pulso de alinhamento estratégico](https://luucasenjoy.github.io/luucasenjoy/#pulso) | Responder a uma avaliação, revisar a resposta e acompanhar a mudança no consolidado. |
+
 ## Formação e ferramentas
 
 Sou formado em Ciência da Computação e curso o MBA em Gestão de Negócios Digitais e Inteligência Artificial na USP/Esalq. Trabalho com Python e SQL para preparar e analisar dados, Power BI para acompanhar indicadores e Power Automate para integrar etapas operacionais.

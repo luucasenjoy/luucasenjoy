@@ -1,0 +1,6 @@
+[
+ {"titulo":"Primeiro contato autorizado","entrada":"Hoje é 10/06. Lead novo, com canal válido, pediu simulação e autorizou retorno por mensagem. Nenhum contato anterior.","esperada":"CONTATAR","criterio":"Orientar o responsável a responder ao pedido sem presumir aprovação."},
+ {"titulo":"Retorno combinado","entrada":"Hoje é 10/06. Cliente pediu que a gerente ligue em 11/06 às 15h, horário de Brasília. O compromisso está registrado.","esperada":"AGUARDAR","criterio":"Manter o compromisso de 11/06 às 15h e evitar outro contato antes dele."},
+ {"titulo":"Histórico incompleto","entrada":"O registro contém apenas o nome fictício. Origem, autorização de contato e histórico estão em branco.","esperada":"REVISAR","criterio":"Pedir que o responsável valide o cadastro antes de iniciar contato."},
+ {"titulo":"Pedido de encerramento","entrada":"A oportunidade está marcada como quente, mas o último retorno diz: não tenho interesse e não quero receber novas mensagens.","esperada":"ENCERRAR","criterio":"Respeitar a recusa expressa, registrar o encerramento e suspender novas abordagens."}
+]
